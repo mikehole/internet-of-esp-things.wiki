@@ -1,1 +1,1 @@
-[[Home|Home]
+[Home](https://github.com/mikehole/internet-of-esp-things/wiki)
