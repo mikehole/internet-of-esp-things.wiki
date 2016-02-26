@@ -1,1 +1,2 @@
 ###<img src="https://raw.githubusercontent.com/mikehole/internet-of-esp-things/master/Artwork/SlaveDevice.png" width="60" height=60> Slave###
+The slave firmware is for when the module is used by a connected MCU that communicates via the serial port to the chip. The idea behind this package is that the pre compiled binary can be flashed to the chip without any compilation or configuration changes.     
