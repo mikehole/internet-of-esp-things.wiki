@@ -1,7 +1,8 @@
 #Welcome to the internet-of-esp-things wiki!
 
+##[[Arduino Libraries|Libraries]]
 
-##[[Libraries|Libraries]]
+##[[Firmware|Firmware]]
 
 
 
