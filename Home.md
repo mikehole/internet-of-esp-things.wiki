@@ -2,7 +2,12 @@
 
 ##[[Arduino Libraries|Libraries]]
 
-##[[Firmware|Firmware]]
+##Firmware
 
+####[[Slave|Slave]]
 
+####[[Master|Master]]
 
+####[[Button|Button]]
+
+####[[Light|Light]]
